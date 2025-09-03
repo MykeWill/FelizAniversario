@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  background: linear-gradient(135deg, #000428, #004e92, #8e0e00, #ffcc00);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+  text-align: center;
+  padding: 50px 20px;
+  animation: fadeIn 2s ease;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.memory {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 50px 0;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.memory img {
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+.memory p {
+  max-width: 700px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  padding: 0px;
+}
+
+.memory.left img { order: 1; }
+.memory.left p { order: 2; }
+.memory.right p { order: 1; }
+.memory.right img { order: 2; }
+
+
+.aviso h2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.memory.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center; 
+}
+
+.memory.center img {
+  width: 100%; 
+  max-width: 600px; 
+  margin-top: 20px; 
+  margin-bottom: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.hearts {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.letter {
+  max-width: 800px; 
+  margin: 20px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: justify;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  opacity: 0; 
+  transform: translateY(40px); 
+  transition: all 1s ease; 
+}
+
+.letter p {
+  margin-bottom: 2px;
+}
+
+.letter ul {
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.letter li {
+  margin-bottom: 8px;
+}
+
+
+.letter.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+@keyframes softGlow {
+  0% { text-shadow: 0 0 0px rgba(255, 200, 200, 0.4); }
+  50% { text-shadow: 0 0 12px rgba(255, 100, 150, 0.6); }
+  100% { text-shadow: 0 0 0px rgba(255, 200, 200, 0.4); }
+}
